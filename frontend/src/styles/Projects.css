@@ -1,0 +1,29 @@
+.back-link { display: inline-block; margin-bottom: 18px; }
+.cat-title { font-size: clamp(2.6rem, 9vw, 5.4rem); }
+
+.folders { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; padding: 10px 0 50px; }
+.folder { display: grid; gap: 10px; align-content: start; padding: 22px; transform: rotate(var(--tilt)); box-shadow: 0 8px 20px rgba(0,0,0,0.14); transition: transform 0.2s; border-radius: 3px; }
+.folder:hover { transform: rotate(0) translateY(-6px); }
+.folder h2 { font-family: var(--font-pixel); font-size: 2rem; line-height: 1; }
+.folder p { font-size: 0.9rem; opacity: 0.9; min-height: 3.9em; }
+.folder-count { font-size: 0.62rem; opacity: 0.8; }
+.folder-shot { position: relative; aspect-ratio: 4 / 3; background: #fff; border: 5px solid #fff; margin: 6px 0; box-shadow: 0 4px 12px rgba(0,0,0,0.18); display: grid; place-items: center; font-size: 1.5rem; color: var(--ink-soft); }
+.folder-shot img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.folder-shot .tape { top: -14px; left: 50%; margin-left: -37px; transform: rotate(-3deg); }
+
+.all-work { padding: 20px 0 20px; }
+.all-title { font-size: clamp(1.8rem, 4vw, 2.6rem); text-transform: uppercase; margin-bottom: 26px; }
+
+.pgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 34px 26px; padding: 6px 0 30px; }
+.pcard { position: relative; display: block; background: #fff; padding: 10px 10px 18px; box-shadow: 0 6px 18px rgba(0,0,0,0.13); transform: rotate(var(--tilt, 0deg)); transition: transform 0.2s, box-shadow 0.2s; }
+.pcard:hover { transform: rotate(0) translateY(-6px); box-shadow: 0 14px 28px rgba(0,0,0,0.2); }
+.pcard .tape { top: -12px; left: 50%; margin-left: -37px; transform: rotate(3deg); }
+.pcard-img { aspect-ratio: 4 / 3; overflow: hidden; background: #eef0ea; }
+.pcard-img img { width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform 0.4s; }
+.pcard:hover .pcard-img img { transform: scale(1.05); }
+.pcard-body { padding: 14px 6px 0; display: grid; gap: 8px; }
+.pcard-cat { font-size: 0.6rem; color: var(--blue); }
+.pcard h3 { font-size: 1.05rem; line-height: 1.25; }
+.pcard-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+
+@media (max-width: 860px) { .folders { grid-template-columns: 1fr; } }

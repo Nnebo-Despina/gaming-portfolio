@@ -1,0 +1,27 @@
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; padding: 10px 0 60px; }
+.step { padding: 24px 24px 28px; transform: rotate(var(--tilt)); box-shadow: 0 8px 20px rgba(0,0,0,0.13); border-radius: 2px; position: relative; }
+.step::after { content: ""; position: absolute; right: 0; bottom: 0; border-style: solid; border-width: 0 0 22px 22px; border-color: transparent transparent rgba(0,0,0,0.14) transparent; }
+.step-n { font-size: 2.8rem; display: block; margin-bottom: 10px; }
+.step h2 { font-size: 1.3rem; margin-bottom: 8px; }
+.step p { font-size: 0.93rem; opacity: 0.92; }
+
+.faq-sec { display: grid; grid-template-columns: 0.8fr 1.4fr; gap: clamp(24px, 5vw, 60px); padding: 20px 0 30px; align-items: start; }
+.faq-head { position: sticky; top: 76px; display: grid; gap: 12px; justify-items: start; }
+.faq-head .hand { font-size: 1.4rem; color: var(--ink-soft); }
+.faq-title { font-size: clamp(2.8rem, 7vw, 4.6rem); }
+.faq-head p { color: var(--ink-soft); }
+.faq-list { display: grid; gap: 12px; }
+.faq { background: #fff; border: 2px solid var(--ink); box-shadow: 4px 4px 0 var(--ink); transition: box-shadow 0.2s, background 0.2s; }
+.faq.open { background: var(--cream); box-shadow: 6px 6px 0 var(--yellow); }
+.faq-q { display: flex; width: 100%; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 18px; text-align: left; font-weight: 700; font-size: 1rem; }
+.faq-plus { display: grid; place-items: center; flex: none; width: 28px; height: 28px; background: var(--ink); color: #fff; transition: transform 0.25s, background 0.25s; }
+.faq.open .faq-plus { transform: rotate(45deg); background: var(--pink); }
+.faq-a { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.3s ease; }
+.faq.open .faq-a { grid-template-rows: 1fr; }
+.faq-a p { overflow: hidden; padding: 0 18px; color: var(--ink-soft); font-size: 0.95rem; }
+.faq.open .faq-a p { padding-bottom: 18px; }
+@media (max-width: 860px) {
+  .steps { grid-template-columns: 1fr; }
+  .faq-sec { grid-template-columns: 1fr; }
+  .faq-head { position: static; }
+}

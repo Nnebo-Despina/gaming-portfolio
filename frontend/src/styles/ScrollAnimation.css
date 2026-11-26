@@ -1,0 +1,10 @@
+.marquee { overflow: hidden; margin: 56px -60px; padding: 10px 0; transform: rotate(-1.2deg); background: var(--ink); }
+.marquee-track { display: flex; width: max-content; animation: marquee 28s linear infinite; }
+.marquee-row { display: flex; gap: 18px; padding-right: 18px; }
+.marquee-row span {
+  font-family: var(--font-mono); font-weight: 700; font-size: 0.8rem; letter-spacing: 0.12em;
+  text-transform: uppercase; padding: 6px 18px; color: var(--ink);
+  clip-path: polygon(0 0, 100% 0, calc(100% - 5px) 25%, 100% 50%, calc(100% - 5px) 75%, 100% 100%, 0 100%, 5px 75%, 0 50%, 5px 25%);
+}
+.marquee-row span.bg-pink, .marquee-row span.bg-green { color: #fff; }
+@keyframes marquee { to { transform: translateX(-50%); } }

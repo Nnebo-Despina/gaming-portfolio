@@ -1,0 +1,38 @@
+.bio { position: relative; display: grid; grid-template-columns: 130px 1fr; gap: 20px; padding-bottom: 40px; }
+.bio-tabs { display: flex; flex-direction: column; gap: 10px; align-items: flex-start; padding-top: 30px; }
+.bio-tab {
+  display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; font-family: var(--font-mono);
+  font-size: 0.62rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; border-radius: 3px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.15); transition: transform 0.15s;
+}
+.bio-tab:hover { transform: translateX(6px); }
+.bio-card { position: relative; background: rgba(255,255,255,0.7); border: 2px solid var(--orange); padding: 54px clamp(20px, 4vw, 44px) 34px; padding-right: clamp(20px, 22vw, 290px); }
+.bio-label { position: absolute; top: -12px; left: 24px; }
+.bio-pic { position: absolute; top: -22px; right: 28px; width: 220px; }
+.bio-pic img { aspect-ratio: 3 / 4; object-position: 50% 20%; }
+.bio-lead { font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.3; margin-bottom: 18px; font-weight: 500; }
+.bio-body { color: var(--ink-soft); max-width: 560px; margin-bottom: 22px; }
+.bio-facts { display: flex; flex-direction: column; gap: 8px; font-size: 0.92rem; font-weight: 500; }
+.bio-facts li { display: flex; align-items: center; gap: 10px; }
+.bio-facts svg { color: var(--orange); flex: none; }
+.bio-facts a:hover { text-decoration: underline; }
+
+.tl-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 5vw, 64px); padding: 30px 0 20px; }
+.tl-title { font-size: clamp(2rem, 5vw, 3.2rem); text-transform: uppercase; }
+.tl-hand { display: block; font-size: 1.3rem; color: var(--ink-soft); margin-bottom: 22px; }
+.tl-list { display: grid; gap: 20px; border-left: 2px dashed #b9b9b0; padding-left: 22px; }
+.tl-item { position: relative; background: #fff; padding: 16px 18px 18px; box-shadow: 0 4px 12px rgba(0,0,0,0.09); transform: rotate(var(--tilt)); }
+.tl-item::before { content: ""; position: absolute; left: -31px; top: 22px; width: 14px; height: 14px; background: var(--yellow); border: 2.5px solid var(--ink); border-radius: 50%; }
+.tl-date { margin-bottom: 10px; }
+.tl-item h3 { font-size: 1.1rem; line-height: 1.25; }
+.tl-place { font-size: 0.85rem; font-weight: 600; color: var(--blue); margin-top: 2px; }
+.tl-text { font-size: 0.9rem; color: var(--ink-soft); margin-top: 8px; }
+
+@media (max-width: 900px) {
+  .bio { grid-template-columns: 1fr; }
+  .bio-tabs { flex-direction: row; flex-wrap: wrap; padding-top: 0; }
+  .bio-card { padding-right: clamp(20px, 4vw, 44px); padding-top: 250px; }
+  .bio-pic { right: auto; left: 50%; margin-left: -100px; width: 200px; top: 14px; }
+  .bio-label { left: 24px; }
+  .tl-wrap { grid-template-columns: 1fr; }
+}
